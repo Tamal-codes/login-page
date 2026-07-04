@@ -1,0 +1,13 @@
+.login-box {
+    text-align: center;
+    background-color: lightblue;
+
+    margin-top: 200px;
+    margin-bottom: 200px;
+    margin-left: 200px;
+    margin-right: 200px;
+border-color: black;
+border-radius: 40px;
+width: 250px;
+height: 250px;
+}
